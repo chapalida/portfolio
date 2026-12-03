@@ -17,46 +17,13 @@
   justify-content: center;
 }
 
-.subnav .subnavbtn {
-  font-size: 16px;  
-  border: none;
-  outline: none;
-  color: white;
-  padding: 14px 16px;
-  background-color: inherit;
-  font-family: inherit;
-  margin: 0;
-  overflow: hidden;
-}
 
-.navbar a:hover, .subnav:hover .subnavbtn {
+
+.navbar a:hover {
   background-color: red;
 }
 
-.subnav-content {
-  display: none;
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  background-color: red;
-  width: 100%;
-  z-index: 1;
-}
 
-.subnav-content a {
-  color: white;
-  text-decoration: none;
-  display: inline-block;
-}
-
-.subnav-content a:hover {
-  background-color: #eee;
-  color: black;
-}
-
-.subnav:hover .subnav-content {
-  display: block;
-}
 .view {display:none}
 .view.active {display:block}
 
@@ -72,6 +39,29 @@ section {
   border: 1px solid #ddd;
   border-radius: 6px;
 }
+
+.wrap {
+  width: min(960px, 100% - 40px);
+  margin-inline: auto;
+}
+
+.section { padding: 88px 0; }
+
+.section-intro {
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.rows { margin-top: 16px; }
+
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 8px 40px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+
 
 /* Add media queries for responsiveness - when the screen is 500px wide or less, stack the links on top of each other */
 @media screen and (max-width: 500px) {
