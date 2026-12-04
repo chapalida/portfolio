@@ -32,10 +32,16 @@
       }
     ]
   },
-  "experience": {
+  "experiences": {
     "intro": "I’m keen to learn new techniques and software introduced by influencers and studios, mostly through social media, and I often experiment with new features by building websites in my own time. I also use my own code and spreadsheets to track my grocery budget and to split costs when eating out or sharing with friends. These are all self-directed projects, taken on independently outside my university studies.",
-    "dropdown":[
+      "categories": [
+        { "id": "all", "label": "All" },
+        { "id": "employment", "label": "Employment & Interns" },
+        { "id": "volunteers", "label": "Volunteers" }
+      ],
+    "item": [
       {
+        "id": "employment",
         "label": "Employment & Interns",
         "layout": "stack",
         "cards": [
@@ -43,6 +49,7 @@
         ]
       },
       {
+        "id": "volunteers",
         "label": "Volunteers",
         "layout": "stack",
         "cards": [

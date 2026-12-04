@@ -96,7 +96,7 @@
   }
 
   function renderExperience(section) {
-    var box = byId("experience-content");
+    var box = byId("experiences-content");
     if (!box || !section) return;
     box.textContent = "";
 
@@ -106,43 +106,35 @@
       });
     }
 
-    var groups = section.dropdown || [];
     var filters = el("div", { class: "filters" });
-    var list = el("div", { class: "experience-list" });
+    var list = el("div", { class: "experiences-list" });
     box.appendChild(filters);
     box.appendChild(list);
 
-    function draw(selectedIndex) {
-      var visible = selectedIndex === "all"
-        ? groups
-        : groups.filter(function (_, idx) { return idx === selectedIndex; });
-      renderCardGroups(list, visible);
+    function getGroupId(group) {
+      if (group.id) return group.id;
+      return (group.label || "").toLowerCase().includes("3d") ? "3d" : "programming";
     }
 
-    var allBtn = el("button", {
-      type: "button",
-      "aria-pressed": "true",
-      text: "All"
-    });
-    allBtn.addEventListener("click", function () {
-      filters.querySelectorAll("button").forEach(function (b) {
-        b.setAttribute("aria-pressed", b === allBtn ? "true" : "false");
+    function draw(filterId) {
+      var groups = (section.item || []).filter(function (group) {
+        return filterId === "all" || getGroupId(group) === filterId;
       });
-      draw("all");
-    });
-    filters.appendChild(allBtn);
+      renderCardGroups(list, groups);
+    }
 
-    groups.forEach(function (group, idx) {
+    (section.categories || []).forEach(function (cat, index) {
       var btn = el("button", {
         type: "button",
-        "aria-pressed": "false",
-        text: group.label
+        "data-filter": cat.id,
+        "aria-pressed": index === 0 ? "true" : "false",
+        text: cat.label
       });
       btn.addEventListener("click", function () {
         filters.querySelectorAll("button").forEach(function (b) {
           b.setAttribute("aria-pressed", b === btn ? "true" : "false");
         });
-        draw(idx);
+        draw(cat.id);
       });
       filters.appendChild(btn);
     });
@@ -152,7 +144,7 @@
 
   function showError(err) {
     console.error("Failed to load content.json:", err);
-    var target = byId("projects-content") || byId("experience-content") || byId("home-content") || document.querySelector("main");
+    var target = byId("projects-content") || byId("experiences-content") || byId("home-content") || document.querySelector("main");
     if (!target) return;
     target.textContent = "";
     target.appendChild(
@@ -175,7 +167,7 @@
       if (data.name) document.title = data.name + " | Portfolio";
       renderHome(data.home);
       renderProjects(data.projects);
-      renderExperience(data.experience);
+      renderExperience(data.experiences);
     })
     .catch(showError);
 })();
