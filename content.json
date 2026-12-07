@@ -17,9 +17,9 @@
         "label": "Programming & Database",
         "layout": "stack",
         "cards": [
-          { "title": "Farewell Flower", "text": "Custom website made for friend who permanently travelled back home." },
-          { "title": "Syn Yu", "text": "A birthday gift to my friend with random pictures I took." },
-          { "title": "MamuBabu", "text": "the 20th BD present to Mamu and Babu." }
+          { "title": "Farewell Flower", "text": "Custom website made for friend who permanently travelled back home.", "url": "https://github.com/chapalida/PrettyBloom" },
+          { "title": "Syn Yu", "text": "A birthday gift to my friend with random pictures I took.", "url": "https://github.com/chapalida/HBDGina2026" },
+          { "title": "MamuBabu", "text": "the 20th BD present to Mamu and Babu.", "url": "https://github.com/chapalida/HBDMM2026" }
         ]
       },
       {
@@ -55,9 +55,9 @@
         "label": "Volunteers",
         "layout": "stack",
         "cards": [
-          { "title": "&commat Monash College and Monash University", "text": "I had participated in Student Leadership and Peer Mentor Programs, where I regularly worked with other students and discussed unit content as a team at Monash College. I am currently a member of the MNET Sponsorship Student Team and participate in MSA volunteer activities at Moansh University, where I continue to contribute to team discussions and activities." },
-          { "title": "Sponsorship Department &commat MNET", "text": "I participated Monash Nexue for Emerging Technologies under Sponsorship Department. " },
-          { "title": "&commat Melbourne Royal Show", "text": "" }
+          { "title": "@Monash College and Monash University", "text": "I had participated in Student Leadership and Peer Mentor Programs, where I regularly worked with other students and discussed unit content as a team at Monash College. I am currently a member of the MNET Sponsorship Student Team and participate in MSA volunteer activities at Moansh University, where I continue to contribute to team discussions and activities." },
+          { "title": "Sponsorship Department @MNET", "text": "I participated Monash Nexue for Emerging Technologies under Sponsorship Department. " },
+          { "title": "@Melbourne Royal Show", "text": "" }
         ]
       }
     ]
