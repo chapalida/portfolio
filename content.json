@@ -5,7 +5,7 @@
     "I enjoy making small projects in my free time. One of them is creating websites for my friends as gifts, which lets me combine my creativity with technology. I also enjoy finding ways to apply coding and IT to everyday life, such as analysing my personal budget and calculating how to split expenses with others."
   ],
   "projects": {   
-    "intro": "I’m keen to learn new techniques and software introduced by influencers and studios, mostly through social media, and I often experiment with new features by building websites in my own time. I also use my own code and spreadsheets to track my grocery budget and to split costs when eating out or sharing with friends. These are all self-directed projects, taken on independently outside my university studies\nA few things I've built. Pick a topic to filter.",
+    "intro": "I'm keen to learn new techniques and software introduced by influencers and studios, mostly through social media, and I often experiment with new features by building websites in my own time. I also use my own code and spreadsheets to track my grocery budget and to split costs when eating out or sharing with friends. These are all self-directed projects, taken on independently outside my university studies\nA few things I've built. Pick a topic to filter.",
     "categories": [
       { "id": "all", "label": "All" },
       { "id": "programming", "label": "Programming & Database" },
