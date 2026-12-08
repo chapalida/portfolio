@@ -32,9 +32,18 @@
     (groups || []).forEach(function (group) {
       var cardsWrap = el("div", { class: "cards " + (group.layout || "stack") });
       (group.cards || []).forEach(function (card) {
+        var titleNode = card.url
+          ? el("a", {
+            href: card.url,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            text: card.title
+          })
+        : document.createTextNode(card.title);
+
         cardsWrap.appendChild(
           el("article", { class: "card" }, [
-            el("h3", { text: card.title }),
+            el("h3", {}, [titleNode] ),
             el("p", { text: card.text })
           ])
         );
