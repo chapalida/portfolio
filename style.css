@@ -1,5 +1,5 @@
 .navbar {
-  background-color: #333;
+  background-color: gray;
   color: #f1f1f1;
   display: flex;
   justify-content: center;
@@ -9,17 +9,21 @@
 
 .navbar a {
   font-size: 16px;
+  font-weight: 600;
   color: white;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
   display: flex;
   justify-content: center;
+  border-radius: 999px;
 }
 
 .navbar a:hover {
   background-color: red;
 }
+
+.navbar a.active { background-color: #333; }
 
 .view {display:none}
 .view.active {display:block}
@@ -31,7 +35,7 @@ section {
 
 .section-intro {
   color: var(--muted);
-  margin-top: 12px;
+  margin-top: 20px;
 }
 
 section.group {
@@ -41,7 +45,7 @@ section.group {
 }
 
 section.group:first-child {
-  margin-top: 0;
+  margin-top: 50px;
 }
 
 .wrap {
@@ -49,7 +53,6 @@ section.group:first-child {
   margin-inline: auto;
   
 }
-
 
 .rows { margin-top: 16px; }
 
@@ -75,10 +78,10 @@ section.group:first-child {
 .row-body > * + * { margin-top: 12px; }
 
 .filters {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin: 28px 0 8px;
+  margin: 0px 0 8px;
 }
 
 .filters button {

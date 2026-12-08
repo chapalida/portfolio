@@ -25,7 +25,7 @@
     homeParagraphs.forEach(function (text) {
       box.appendChild(el("p", { text: text }));
     });
-  }
+  }    
 
   function renderCardGroups(container, groups) {
     container.textContent = "";
